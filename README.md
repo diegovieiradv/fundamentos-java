@@ -1,40 +1,21 @@
-# New Project
+# Exercícios de fundamentos em Java
 
-Colecao de exercicios e demos em Java para aprendizado de conceitos fundamentais.
+Quatro programas de terminal para praticar tipos, condicionais, laços, entrada de dados e formatação. Não são partes de uma aplicação única e não dependem de Spring, banco ou API.
 
-## Descricao
+| Programa | O que pratica |
+| --- | --- |
+| [Main](src/Main.java) | Dados de um filme, médias, conversão de tipos, incremento e conversão de Celsius para Fahrenheit. |
+| [Condicional](src/Condicional.java) | Classificação pelo ano e decisão de acesso conforme inclusão e tipo de plano. |
+| [Banco](src/Banco.java) | Consulta de saldo, recebimento e transferência em um menu de conta fictícia, sem persistência. |
+| [Leitura](src/Leitura.java) | Entrada com `Scanner`, notas até `-1` e uma segunda leitura de avaliações; a média atual reaproveita o acumulador das duas leituras. |
 
-Projeto educacional com programas console que exploram conceitos basicos de Java: variaveis, operadores, condicionais, loops, entrada de dados e formatacao de strings. Tema relacionado a plataforma de streaming "Screen Match".
+## Como executar
 
-## Programas Inclusos
-
-- **Main.java** - Exercicios de sintaxe basica, variaveis e formatacao
-- **Banco.java** - Simulador de conta bancaria interativo
-- **Condicional.java** - Demo de logica condicional (if/else)
-- **Leitura.java** - Exercicio de entrada de dados com media de notas
-
-## Tecnologias
-
-- **Linguagem:** Java (versao padrao)
-- **Dependencias:** Apenas java.util.Scanner
-- **IDE:** IntelliJ IDEA
-
-## Como Rodar
+Com JDK 17 ou superior, use a classe principal desejada no IntelliJ ou compile:
 
 ```bash
-# Compile
-cd src
-javac *.java
-
-# Execute qualquer programa
-java Main
-java Banco
-java Condicional
-java Leitura
+javac -d out src/*.java
+java -cp out Main
 ```
 
-Ou abra no IntelliJ IDEA e execute diretamente.
-
-## Licenca
-
-MIT License - Diego Vieira
+Substitua `Main` por `Banco`, `Condicional` ou `Leitura` para abrir outro exercício. Use somente dados fictícios. As regras e a validação de entradas são demonstrativas.
